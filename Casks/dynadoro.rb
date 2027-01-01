@@ -1,6 +1,6 @@
 cask "dynadoro" do
-  version "2.12"
-  sha256 "92a8fdeecfaf1ef8ffc78557ea7b051bc7e8a5f5c900bcdaed8b8e3d5c09931e"
+  version "2.13"
+  sha256 "ee67c157c346ccb25bcb36094f56045f1c97b27a972acd70ef7d6dac2ae178b7"
   url "https://github.com/manghat/dynadoro/releases/download/v#{version}/Dynadoro.zip"
   name "Dynadoro"
   desc "Timer you drive with plain text: write your day, it runs itself"
